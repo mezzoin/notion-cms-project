@@ -1,0 +1,6 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "node C:/Users/mezzo/Dropbox/workspace/notion-cms-project/.claude/statusline.js"
+  }
+}
